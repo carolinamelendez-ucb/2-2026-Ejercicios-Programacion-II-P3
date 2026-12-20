@@ -1,0 +1,8 @@
+﻿COMPILACIÓN: Exitosa con warnings
+==================
+Warning 1: línea 80 en algunasClases.cpp
+JugueteElectronico::calcularTiempoElaboracion() usa coma en lugar de punto decimal (0, 5 en lugar de 0.5)
+
+Warning 2: líneas 172, 174 en algunasClases.cpp
+Variables sin usar: contadorOsos, contadorTrenes
+
